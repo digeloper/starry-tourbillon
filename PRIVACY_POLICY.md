@@ -1,57 +1,108 @@
-# Starry Tourbillon 워치페이스 개인정보처리방침
+> 이 문서는 [GwithUS 워치페이스 공통 개인정보처리방침](https://github.com/digeloper/gwithus-watchfaces/blob/main/PRIVACY_POLICY.md)과 같습니다. 원본은 그 저장소에서 관리합니다.
+> This is a copy of the [GwithUS Watch Faces Privacy Policy](https://github.com/digeloper/gwithus-watchfaces/blob/main/PRIVACY_POLICY.md), which is maintained there.
+
+# GwithUS 워치페이스 개인정보처리방침
 
 시행일: 2026-12-05
 
-## 요약: 이 워치페이스는 개인정보를 수집하지 않습니다
+이 방침은 GwithUS가 Google Play에 내는 모든 Wear OS 워치페이스(이하 "워치페이스")에 함께 적용됩니다.
+적용되는 워치페이스는 아래 [적용 대상](#적용-대상)에 있으며, 새 워치페이스를 낼 때마다 목록에 더합니다.
 
-Starry Tourbillon 워치페이스(이하 "앱")는 실행 코드, 권한, 인터넷 연결 없이 동작하며,
-어떠한 개인정보도 수집·저장·전송하지 않습니다.
+## 요약: 워치페이스는 개인정보를 수집하지 않습니다
+
+GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 리소스만 담고 있습니다.
+실행 코드, 권한, 인터넷 연결 없이 동작하며, 어떠한 개인정보도 수집·저장·전송하지 않습니다.
 
 ## 1. 수집하는 개인정보
 
 없습니다. 회원가입이 없고, 개발자나 제3자에게 어떤 데이터도 전송하지 않습니다.
 
-## 2. 기기 내에서만 처리되는 정보
+## 2. 기기 안에서만 쓰는 정보
 
-- **시각·날짜·달의 위상**: 화면에 표시하기 위해 시계의 시스템 시각으로 시계 안에서만
-  계산합니다. 어디에도 저장하거나 전송하지 않습니다.
-- 앱은 Wear OS의 Watch Face Format으로 만든 디자인 리소스만 담고 있어, 기기의 다른
-  정보(위치, 건강, 연락처 등)에 접근할 수 없습니다.
+워치페이스는 화면을 그리는 데 필요한 값을 Wear OS에게서 받아 시계 안에서 표시만 합니다.
+어떤 값도 저장하거나 전송하지 않습니다. 워치페이스마다 쓰는 값은 다음과 같습니다.
+
+- **시각·날짜**: 시계의 시스템 시각. 모든 워치페이스가 씁니다.
+- **달의 위상**: 시스템 시각으로 시계 안에서 계산합니다. (Starry Tourbillon)
+- **기울기**: Wear OS가 넘겨 주는 기울기 각도를 화면의 빛과 무늬를 움직이는 순간에만 씁니다. (윤슬)
+- **컴플리케이션**: 사용자가 고른 제공자(예: 시계의 기본 걸음 수)가 Wear OS를 통해 보내 주는
+  글자·아이콘·값을 화면에 표시만 합니다. 워치페이스는 건강 데이터 권한이 없고, 걸음 수 같은 값을
+  직접 읽거나 저장하지 않습니다. 워치페이스 편집 화면에서 제공자를 바꾸거나 끌 수 있습니다. (윤슬)
+
+워치페이스는 위치, 연락처, 건강 기록 같은 기기의 다른 정보에 접근할 수 없습니다.
 
 ## 3. 외부 전송
 
-없습니다. 앱은 인터넷 권한이 없고 광고·분석·추적 도구를 쓰지 않습니다.
+없습니다. 워치페이스는 인터넷 권한이 없고 광고·분석·추적 도구를 쓰지 않습니다.
 
-## 4. 문의
+## 4. 적용 대상
 
-- GitHub: https://github.com/digeloper/starry-tourbillon/issues
+| 워치페이스 | 패키지 이름 |
+|---|---|
+| Starry Tourbillon | `com.gwithus.starrytourbillon` |
+| 윤슬 (Yunseul) | `com.gwithus.yunseul` |
+
+## 5. 방침의 변경
+
+방침을 바꾸면 이 문서의 시행일을 고치고, 변경 내용은 이 저장소의 기록에 남습니다.
+
+## 6. 문의
+
+- GitHub Issues: https://github.com/digeloper/gwithus-watchfaces/issues
 
 ---
 
-# Starry Tourbillon Watch Face Privacy Policy
+# GwithUS Watch Faces Privacy Policy
 
 Effective date: 2026-12-05
 
-## Summary: this watch face collects no personal information
+This policy applies to every Wear OS watch face that GwithUS publishes on Google Play ("the watch
+faces"). The watch faces it covers are listed under [Covered watch faces](#4-covered-watch-faces),
+and each new watch face is added to that list when it is released.
 
-The Starry Tourbillon watch face ("the app") runs without executable code, permissions or an
-internet connection, and does not collect, store or transmit any personal information.
+## Summary: the watch faces collect no personal information
+
+GwithUS watch faces contain only design resources built with the Wear OS Watch Face Format. They run
+without executable code, permissions or an internet connection, and do not collect, store or transmit
+any personal information.
 
 ## 1. Personal information collected
 
 None. There is no sign-up, and no data is sent to the developer or any third party.
 
-## 2. Information processed only on the device
+## 2. Information used only on the device
 
-- **Time, date and moon phase** are computed on the watch from its system clock for display
-  only. They are never stored or transmitted.
-- The app contains only design resources built with the Wear OS Watch Face Format, so it cannot
-  access any other information on the device (location, health, contacts, etc.).
+The watch faces receive the values they need to draw the screen from Wear OS and only display them on
+the watch. No value is stored or transmitted. The values each watch face uses are:
+
+- **Time and date** from the watch's system clock. Used by every watch face.
+- **Moon phase**, computed on the watch from the system clock. (Starry Tourbillon)
+- **Tilt**: the tilt angle that Wear OS passes to the watch face, used only while drawing to move the
+  light and patterns on the dial. (Yunseul)
+- **Complications**: the text, icon and value that the data source you choose (for example the watch's
+  built-in step count) sends through Wear OS are only displayed. The watch faces have no health
+  permissions and never read or store values such as your step count themselves. You can change the
+  source or turn it off in the watch face editor. (Yunseul)
+
+The watch faces cannot access any other information on the device, such as location, contacts or
+health records.
 
 ## 3. Transfers to third parties
 
-None. The app has no internet permission and uses no advertising, analytics or tracking tools.
+None. The watch faces have no internet permission and use no advertising, analytics or tracking tools.
 
-## 4. Contact
+## 4. Covered watch faces
 
-- GitHub: https://github.com/digeloper/starry-tourbillon/issues
+| Watch face | Package name |
+|---|---|
+| Starry Tourbillon | `com.gwithus.starrytourbillon` |
+| Yunseul | `com.gwithus.yunseul` |
+
+## 5. Changes to this policy
+
+When this policy changes, its effective date is updated, and the change is kept in this repository's
+history.
+
+## 6. Contact
+
+- GitHub Issues: https://github.com/digeloper/gwithus-watchfaces/issues
