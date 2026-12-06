@@ -3,7 +3,7 @@
 
 # GwithUS 워치페이스 개인정보처리방침
 
-시행일: 2026-12-05
+시행일: 2026-12-07 (처음 시행 2026-12-05)
 
 이 방침은 GwithUS가 Google Play에 내는 모든 Wear OS 워치페이스(이하 "워치페이스")에 함께 적용됩니다.
 적용되는 워치페이스는 아래 [적용 대상](#적용-대상)에 있으며, 새 워치페이스를 낼 때마다 목록에 더합니다.
@@ -25,9 +25,14 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 - **시각·날짜**: 시계의 시스템 시각. 모든 워치페이스가 씁니다.
 - **달의 위상**: 시스템 시각으로 시계 안에서 계산합니다. (Starry Tourbillon)
 - **기울기**: Wear OS가 넘겨 주는 기울기 각도를 화면의 빛과 무늬를 움직이는 순간에만 씁니다. (윤슬)
-- **컴플리케이션**: 사용자가 고른 제공자(예: 시계의 기본 걸음 수)가 Wear OS를 통해 보내 주는
+- **심박·걸음 수·배터리**: Wear OS가 넘겨 주는 지금 심박수, 오늘 걸음 수와 걸음 목표, 배터리 잔량과
+  충전 상태를 화면에 표시만 합니다. 워치페이스는 건강 데이터 권한(신체 센서, 활동 인식 등)이 없고,
+  센서나 건강 기록을 직접 읽지 않으며, 값을 기록·저장하지 않습니다. (길잡이)
+- **날씨**: Wear OS가 넘겨 주는 지금 날씨 상태, 기온, 낮·밤 여부를 화면에 표시만 합니다. 날씨는 시계의
+  날씨 서비스가 마련하며, 워치페이스는 위치 정보에 접근하지 않습니다. (길잡이)
+- **컴플리케이션**: 사용자가 고른 제공자(예: 시계의 기본 걸음 수, 일출·일몰)가 Wear OS를 통해 보내 주는
   글자·아이콘·값을 화면에 표시만 합니다. 워치페이스는 건강 데이터 권한이 없고, 걸음 수 같은 값을
-  직접 읽거나 저장하지 않습니다. 워치페이스 편집 화면에서 제공자를 바꾸거나 끌 수 있습니다. (윤슬)
+  직접 읽거나 저장하지 않습니다. 워치페이스 편집 화면에서 제공자를 바꾸거나 끌 수 있습니다. (윤슬, 길잡이)
 
 워치페이스는 위치, 연락처, 건강 기록 같은 기기의 다른 정보에 접근할 수 없습니다.
 
@@ -41,6 +46,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 |---|---|
 | Starry Tourbillon | `com.gwithus.starrytourbillon` |
 | 윤슬 (Yunseul) | `com.gwithus.yunseul` |
+| 길잡이 (Wayfinder) | `com.gwithus.wayfinder` |
 
 ## 5. 방침의 변경
 
@@ -54,7 +60,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 
 # GwithUS Watch Faces Privacy Policy
 
-Effective date: 2026-12-05
+Effective date: 2026-12-07 (first effective 2026-12-05)
 
 This policy applies to every Wear OS watch face that GwithUS publishes on Google Play ("the watch
 faces"). The watch faces it covers are listed under [Covered watch faces](#4-covered-watch-faces),
@@ -79,10 +85,17 @@ the watch. No value is stored or transmitted. The values each watch face uses ar
 - **Moon phase**, computed on the watch from the system clock. (Starry Tourbillon)
 - **Tilt**: the tilt angle that Wear OS passes to the watch face, used only while drawing to move the
   light and patterns on the dial. (Yunseul)
+- **Heart rate, steps and battery**: the current heart rate, today's step count and step goal, and the
+  battery level and charging state that Wear OS passes to the watch face are only displayed. The watch
+  faces have no health permissions (such as body sensors or activity recognition), never read sensors
+  or health records themselves, and do not record or store these values. (Wayfinder)
+- **Weather**: the current weather condition, temperature and whether it is day or night, as passed by
+  Wear OS, are only displayed. The weather comes from the watch's own weather service; the watch faces
+  do not access your location. (Wayfinder)
 - **Complications**: the text, icon and value that the data source you choose (for example the watch's
-  built-in step count) sends through Wear OS are only displayed. The watch faces have no health
-  permissions and never read or store values such as your step count themselves. You can change the
-  source or turn it off in the watch face editor. (Yunseul)
+  built-in step count or sunrise/sunset) sends through Wear OS are only displayed. The watch faces have
+  no health permissions and never read or store values such as your step count themselves. You can
+  change the source or turn it off in the watch face editor. (Yunseul, Wayfinder)
 
 The watch faces cannot access any other information on the device, such as location, contacts or
 health records.
@@ -97,6 +110,7 @@ None. The watch faces have no internet permission and use no advertising, analyt
 |---|---|
 | Starry Tourbillon | `com.gwithus.starrytourbillon` |
 | Yunseul | `com.gwithus.yunseul` |
+| Wayfinder | `com.gwithus.wayfinder` |
 
 ## 5. Changes to this policy
 
