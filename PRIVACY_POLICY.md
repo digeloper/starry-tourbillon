@@ -3,7 +3,7 @@
 
 # GwithUS 워치페이스 개인정보처리방침
 
-시행일: 2026-12-15 (처음 시행 2026-12-05)
+시행일: 2026-12-19 (처음 시행 2026-12-05)
 
 이 방침은 GwithUS가 Google Play에 내는 모든 Wear OS 워치페이스(이하 "워치페이스")에 함께 적용됩니다.
 적용되는 워치페이스는 아래 [적용 대상](#4-적용-대상)에 있으며, 새 워치페이스를 낼 때마다 목록에 더합니다.
@@ -25,11 +25,11 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 - **시각·날짜**: 시계의 시스템 시각. 모든 워치페이스가 씁니다.
 - **달의 위상**: 시계의 시스템 시각으로 계산하거나(Starry Tourbillon), Wear OS가 넘겨 주는 달 위상 값을
   화면에 표시만 합니다(자개).
-- **기울기**: Wear OS가 넘겨 주는 기울기 각도를 화면의 빛·무늬·별하늘·자개 빛깔·야광과 플랑크톤을
-  움직이는 순간에만 씁니다. (윤슬, 별자리, 자개, 심해)
+- **기울기**: Wear OS가 넘겨 주는 기울기 각도를 화면의 빛·무늬·별하늘·자개 빛깔·야광과 플랑크톤·색유리
+  반짝임을 움직이는 순간에만 씁니다. (윤슬, 별자리, 자개, 심해, 빛창)
 - **심박·걸음 수**: Wear OS가 넘겨 주는 지금 심박수, 오늘 걸음 수(및 걸음 목표)를 화면에 표시만 합니다.
   워치페이스는 건강 데이터 권한(신체 센서, 활동 인식 등)이 없고, 센서나 건강 기록을 직접 읽지 않으며,
-  값을 기록·저장하지 않습니다. (길잡이, 별자리, 자개, 심해)
+  값을 기록·저장하지 않습니다. (길잡이, 별자리, 자개, 심해 / 빛창은 걸음 수만 사용)
 - **배터리**: Wear OS가 넘겨 주는 배터리 잔량과 충전 상태를 화면에 표시만 합니다. (길잡이)
 - **날씨**: Wear OS가 넘겨 주는 지금 날씨 상태, 기온, 낮·밤 여부를 화면에 표시만 합니다. 날씨는 시계의
   날씨 서비스가 마련하며, 워치페이스는 위치 정보에 접근하지 않습니다. (길잡이)
@@ -53,6 +53,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 | 별자리 (Asterism) | `com.gwithus.asterism` |
 | 자개 (Jagae) | `com.gwithus.jagae` |
 | 심해 (Abyss) | `com.gwithus.abyss` |
+| 빛창 (Lumen) | `com.gwithus.lumen` |
 
 ## 5. 방침의 변경
 
@@ -66,7 +67,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 
 # GwithUS Watch Faces Privacy Policy
 
-Effective date: 2026-12-15 (first effective 2026-12-05)
+Effective date: 2026-12-19 (first effective 2026-12-05)
 
 This policy applies to every Wear OS watch face that GwithUS publishes on Google Play ("the watch
 faces"). The watch faces it covers are listed under [Covered watch faces](#4-covered-watch-faces),
@@ -91,12 +92,12 @@ the watch. No value is stored or transmitted. The values each watch face uses ar
 - **Moon phase**: computed on the watch from the system clock (Starry Tourbillon), or received from
   Wear OS and only displayed (Jagae).
 - **Tilt**: the tilt angle that Wear OS passes to the watch face, used only while drawing to move the
-  light, patterns, starfield, nacre sheen, or lume and plankton layers on the dial. (Yunseul, Asterism,
-  Jagae, Abyss)
+  light, patterns, starfield, nacre sheen, lume and plankton layers, or stained-glass sparkles on the
+  dial. (Yunseul, Asterism, Jagae, Abyss, Lumen)
 - **Heart rate and steps**: the current heart rate and today's step count (and step goal where shown)
   that Wear OS passes to the watch face are only displayed. The watch faces have no health permissions
   (such as body sensors or activity recognition), never read sensors or health records themselves, and
-  do not record or store these values. (Wayfinder, Asterism, Jagae, Abyss)
+  do not record or store these values. (Wayfinder, Asterism, Jagae, Abyss; Lumen displays steps only)
 - **Battery**: the battery level and charging state that Wear OS passes to the watch face are only
   displayed. (Wayfinder)
 - **Weather**: the current weather condition, temperature and whether it is day or night, as passed by
@@ -124,6 +125,7 @@ None. The watch faces have no internet permission and use no advertising, analyt
 | Asterism | `com.gwithus.asterism` |
 | Jagae | `com.gwithus.jagae` |
 | Abyss | `com.gwithus.abyss` |
+| Lumen | `com.gwithus.lumen` |
 
 ## 5. Changes to this policy
 
