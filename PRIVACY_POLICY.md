@@ -56,6 +56,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 | 빛창 (Lumen) | `com.gwithus.lumen` |
 | 참빛 (True Light) | `com.gwithus.chambit` |
 | 장미창 (Rose Window) | `com.gwithus.rosewindow` |
+| 장과 절 (Chapter & Verse) | `com.gwithus.chapterverse` |
 
 ## 5. 방침의 변경
 
@@ -132,6 +133,7 @@ None. The watch faces have no internet permission and use no advertising, analyt
 | Lumen | `com.gwithus.lumen` |
 | True Light | `com.gwithus.chambit` |
 | Rose Window | `com.gwithus.rosewindow` |
+| Chapter & Verse | `com.gwithus.chapterverse` |
 
 ## 5. Changes to this policy
 
