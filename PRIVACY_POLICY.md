@@ -61,6 +61,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 | 장과 절 (Chapter & Verse) | `com.gwithus.chapterverse` |
 | 양 세기 (Counting Sheep) | `com.gwithus.countingsheep` |
 | 등불 (Lamp Unto My Feet) | `com.gwithus.lampuntomyfeet` |
+| 시와 찬송 (Psalms & Hymns) | `com.gwithus.psalmsandhymns` |
 
 ## 5. 방침의 변경
 
@@ -144,6 +145,7 @@ None. The watch faces have no internet permission and use no advertising, analyt
 | Chapter & Verse | `com.gwithus.chapterverse` |
 | Counting Sheep | `com.gwithus.countingsheep` |
 | Lamp Unto My Feet | `com.gwithus.lampuntomyfeet` |
+| Psalms & Hymns | `com.gwithus.psalmsandhymns` |
 
 ## 5. Changes to this policy
 
