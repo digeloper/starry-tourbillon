@@ -64,6 +64,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 | 시와 찬송 (Psalms & Hymns) | `com.gwithus.psalmsandhymns` |
 | 일곱 날 (Seven Days of Creation) | `com.gwithus.sevendaysofcreation` |
 | 산을 향하여 (Lift Up Mine Eyes) | `com.gwithus.liftupmineeyes` |
+| 시냇가에 심은 나무 (Like a Tree Planted) | `com.gwithus.likeatreeplanted` |
 
 ## 5. 방침의 변경
 
@@ -150,6 +151,7 @@ None. The watch faces have no internet permission and use no advertising, analyt
 | Psalms & Hymns | `com.gwithus.psalmsandhymns` |
 | Seven Days of Creation | `com.gwithus.sevendaysofcreation` |
 | Lift Up Mine Eyes | `com.gwithus.liftupmineeyes` |
+| Like a Tree Planted | `com.gwithus.likeatreeplanted` |
 
 ## 5. Changes to this policy
 
