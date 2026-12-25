@@ -63,6 +63,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 | 등불 (Lamp Unto My Feet) | `com.gwithus.lampuntomyfeet` |
 | 시와 찬송 (Psalms & Hymns) | `com.gwithus.psalmsandhymns` |
 | 일곱 날 (Seven Days of Creation) | `com.gwithus.sevendaysofcreation` |
+| 산을 향하여 (Lift Up Mine Eyes) | `com.gwithus.liftupmineeyes` |
 
 ## 5. 방침의 변경
 
@@ -148,6 +149,7 @@ None. The watch faces have no internet permission and use no advertising, analyt
 | Lamp Unto My Feet | `com.gwithus.lampuntomyfeet` |
 | Psalms & Hymns | `com.gwithus.psalmsandhymns` |
 | Seven Days of Creation | `com.gwithus.sevendaysofcreation` |
+| Lift Up Mine Eyes | `com.gwithus.liftupmineeyes` |
 
 ## 5. Changes to this policy
 
