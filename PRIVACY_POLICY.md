@@ -3,7 +3,7 @@
 
 # GwithUS 워치페이스 개인정보처리방침
 
-시행일: 2026-12-24 (처음 시행 2026-12-05)
+시행일: 2026-12-25 (처음 시행 2026-12-05)
 
 이 방침은 GwithUS가 Google Play에 내는 모든 Wear OS 워치페이스(이하 "워치페이스")에 함께 적용됩니다.
 적용되는 워치페이스는 아래 [적용 대상](#4-적용-대상)에 있으며, 새 워치페이스를 낼 때마다 목록에 더합니다.
@@ -62,6 +62,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 | 양 세기 (Counting Sheep) | `com.gwithus.countingsheep` |
 | 등불 (Lamp Unto My Feet) | `com.gwithus.lampuntomyfeet` |
 | 시와 찬송 (Psalms & Hymns) | `com.gwithus.psalmsandhymns` |
+| 일곱 날 (Seven Days of Creation) | `com.gwithus.sevendaysofcreation` |
 
 ## 5. 방침의 변경
 
@@ -75,7 +76,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 
 # GwithUS Watch Faces Privacy Policy
 
-Effective date: 2026-12-24 (first effective 2026-12-05)
+Effective date: 2026-12-25 (first effective 2026-12-05)
 
 This policy applies to every Wear OS watch face that GwithUS publishes on Google Play ("the watch
 faces"). The watch faces it covers are listed under [Covered watch faces](#4-covered-watch-faces),
@@ -146,6 +147,7 @@ None. The watch faces have no internet permission and use no advertising, analyt
 | Counting Sheep | `com.gwithus.countingsheep` |
 | Lamp Unto My Feet | `com.gwithus.lampuntomyfeet` |
 | Psalms & Hymns | `com.gwithus.psalmsandhymns` |
+| Seven Days of Creation | `com.gwithus.sevendaysofcreation` |
 
 ## 5. Changes to this policy
 
