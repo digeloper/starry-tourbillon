@@ -26,11 +26,11 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 - **달의 위상**: 시계의 시스템 시각으로 계산하거나(Starry Tourbillon), Wear OS가 넘겨 주는 달 위상 값을
   화면에 표시만 합니다(자개 / 참빛은 1.0.0만 사용).
 - **기울기**: Wear OS가 넘겨 주는 기울기 각도를 화면의 빛·무늬·별하늘·자개 빛깔·야광과 플랑크톤·색유리
-  반짝임·빛의 틈·둥근 창 색유리와 바늘 그림자·하늘과 비둘기를 움직이는 순간에만 씁니다. (윤슬, 별자리, 자개, 심해, 빛창, 장미창, 감람 새 잎사귀 / 참빛은 1.0.0만 사용)
+  반짝임·빛의 틈·둥근 창 색유리와 바늘 그림자·하늘과 비둘기·나무를 움직이는 순간에만 씁니다. (윤슬, 별자리, 자개, 심해, 빛창, 장미창, 감람 새 잎사귀, 겨자씨 한 알 / 참빛은 1.0.0만 사용)
 - **심박·걸음 수**: Wear OS가 넘겨 주는 지금 심박수, 오늘 걸음 수(및 걸음 목표 진행)를 화면에 표시만 합니다.
   워치페이스는 건강 데이터 권한(신체 센서, 활동 인식 등)이 없고, 센서나 건강 기록을 직접 읽지 않으며,
-  값을 기록·저장하지 않습니다. (길잡이, 별자리, 자개, 심해 / 빛창·장미창·양 세기는 걸음 수만 사용, 참빛은 걸음 수와 걸음 목표 진행만 사용)
-- **배터리**: Wear OS가 넘겨 주는 배터리 잔량과 충전 상태를 화면에 표시만 합니다. (길잡이 / 참빛은 1.1.0부터 날씨를 쓸 수 없을 때 배터리 잔량만 사용)
+  값을 기록·저장하지 않습니다. (길잡이, 별자리, 자개, 심해 / 빛창·장미창·양 세기·겨자씨 한 알은 걸음 수만 사용, 참빛은 걸음 수와 걸음 목표 진행만 사용)
+- **배터리**: Wear OS가 넘겨 주는 배터리 잔량과 충전 상태를 화면에 표시만 합니다. (길잡이 / 겨자씨 한 알은 배터리 잔량만 사용, 참빛은 1.1.0부터 날씨를 쓸 수 없을 때 배터리 잔량만 사용)
 - **날씨**: Wear OS가 넘겨 주는 지금 날씨 상태, 기온, 낮·밤 여부를 화면에 표시만 합니다. 날씨는 시계의
   날씨 서비스가 마련하며, 워치페이스는 위치 정보에 접근하지 않습니다. 날씨를 불러오기 위해 워치 시스템이
   위치 사용 허용을 요청할 수 있으며, 허용 여부는 워치의 시스템 설정에서 언제든 바꿀 수 있습니다.
@@ -70,6 +70,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 | 감람 새 잎사귀 (An Olive Leaf) | `com.gwithus.anoliveleaf` |
 | 별을 보고 (When They Saw the Star) | `com.gwithus.whentheysawthestar` |
 | 사슴과 시냇물 (The Water Brooks) | `com.gwithus.thewaterbrooks` |
+| 겨자씨 한 알 (A Mustard Seed) | `com.gwithus.amustardseed` |
 
 ## 5. 방침의 변경
 
@@ -109,17 +110,17 @@ the watch. No value is stored or transmitted. The values each watch face uses ar
   Wear OS and only displayed (Jagae; True Light 1.0.0 only).
 - **Tilt**: the tilt angle that Wear OS passes to the watch face, used only while drawing to move the
   light, patterns, starfield, nacre sheen, lume and plankton layers, stained-glass sparkles, slit-wall
-  light, colored roundel glass, hand shadows, or the sky and dove on the dial. (Yunseul, Asterism,
-  Jagae, Abyss, Lumen, Rose Window, An Olive Leaf; True Light 1.0.0 only)
+  light, colored roundel glass, hand shadows, the sky and dove, or the tree on the dial. (Yunseul,
+  Asterism, Jagae, Abyss, Lumen, Rose Window, An Olive Leaf, A Mustard Seed; True Light 1.0.0 only)
 - **Heart rate and steps**: the current heart rate and today's step count (and step goal progress
   where shown) that Wear OS passes to the watch face are only displayed. The watch faces have no
   health permissions (such as body sensors or activity recognition), never read sensors or health
   records themselves, and do not record or store these values. (Wayfinder, Asterism, Jagae, Abyss;
-  Lumen, Rose Window and Counting Sheep display steps only; True Light displays steps and step goal
-  progress only)
+  Lumen, Rose Window, Counting Sheep and A Mustard Seed display steps only; True Light displays steps
+  and step goal progress only)
 - **Battery**: the battery level and charging state that Wear OS passes to the watch face are only
-  displayed. (Wayfinder; True Light 1.1.0 and later displays battery level only when weather is
-  unavailable)
+  displayed. (Wayfinder; A Mustard Seed displays battery level only; True Light 1.1.0 and later
+  displays battery level only when weather is unavailable)
 - **Weather**: the current weather condition, temperature and whether it is day or night, as passed by
   Wear OS, are only displayed. The weather comes from the watch's own weather service; the watch faces
   do not access your location. Your watch system may ask for location permission to fetch weather, and
@@ -162,6 +163,7 @@ None. The watch faces have no internet permission and use no advertising, analyt
 | An Olive Leaf | `com.gwithus.anoliveleaf` |
 | When They Saw the Star | `com.gwithus.whentheysawthestar` |
 | The Water Brooks | `com.gwithus.thewaterbrooks` |
+| A Mustard Seed | `com.gwithus.amustardseed` |
 
 ## 5. Changes to this policy
 
