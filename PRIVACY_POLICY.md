@@ -3,7 +3,7 @@
 
 # GwithUS 워치페이스 개인정보처리방침
 
-시행일: 2026-12-31 (처음 시행 2026-12-05)
+시행일: 2027-01-01 (처음 시행 2026-12-05)
 
 이 방침은 GwithUS가 Google Play에 내는 모든 Wear OS 워치페이스(이하 "워치페이스")에 함께 적용됩니다.
 적용되는 워치페이스는 아래 [적용 대상](#4-적용-대상)에 있으며, 새 워치페이스를 낼 때마다 목록에 더합니다.
@@ -71,6 +71,8 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 | 별을 보고 (When They Saw the Star) | `com.gwithus.whentheysawthestar` |
 | 사슴과 시냇물 (The Water Brooks) | `com.gwithus.thewaterbrooks` |
 | 겨자씨 한 알 (A Mustard Seed) | `com.gwithus.amustardseed` |
+| 다윗의 수금 (David's Harp) | `com.gwithus.davidsharp` |
+| 그물을 내리리이다 (Let Down the Net) | `com.gwithus.letdownthenet` |
 
 ## 5. 방침의 변경
 
@@ -84,7 +86,7 @@ GwithUS 워치페이스는 Wear OS의 Watch Face Format으로 만든 디자인 �
 
 # GwithUS Watch Faces Privacy Policy
 
-Effective date: 2026-12-31 (first effective 2026-12-05)
+Effective date: 2027-01-01 (first effective 2026-12-05)
 
 This policy applies to every Wear OS watch face that GwithUS publishes on Google Play ("the watch
 faces"). The watch faces it covers are listed under [Covered watch faces](#4-covered-watch-faces),
@@ -164,6 +166,8 @@ None. The watch faces have no internet permission and use no advertising, analyt
 | When They Saw the Star | `com.gwithus.whentheysawthestar` |
 | The Water Brooks | `com.gwithus.thewaterbrooks` |
 | A Mustard Seed | `com.gwithus.amustardseed` |
+| David's Harp | `com.gwithus.davidsharp` |
+| Let Down the Net | `com.gwithus.letdownthenet` |
 
 ## 5. Changes to this policy
 
